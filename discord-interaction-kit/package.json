@@ -1,0 +1,30 @@
+{
+  "name": "@koors/discord-interaction-kit",
+  "version": "1.0.0",
+  "description": "Lightweight interaction framework for discord.js",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "keywords": [
+    "discord",
+    "discord.js",
+    "interactions",
+    "buttons",
+    "modals",
+    "framework"
+  ],
+  "author": "Koors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koors-systems/discord-interaction-kit.git"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
